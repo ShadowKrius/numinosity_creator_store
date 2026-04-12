@@ -26,6 +26,7 @@
   --serif: 'Cormorant Garamond', Georgia, serif;
   --sans: 'Work Sans', sans-serif;
   --mono: 'Space Mono', monospace;
+  --display: 'Decalotype', 'Work Sans', sans-serif;
 }
 
 *,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
@@ -46,7 +47,12 @@ nav {
   background:rgba(10,10,10,.97); backdrop-filter:blur(20px);
   border-bottom:1px solid rgba(245,245,240,.05);
 }
-.nav-logo { font-family:'Decalotype', 'Work Sans', sans-serif; font-size:20px; letter-spacing:.08em; color:var(--lime); border:1px solid var(--lime); padding:5px 14px 3px; text-decoration:none; }
+.nav-logo {
+  font-family: var(--display); font-size: 22px;
+  letter-spacing: .08em; color: var(--lime);
+  border: 1px solid var(--lime); padding: 5px 14px 3px;
+  text-decoration: none;
+}
 .nav-logo span { font-family:var(--sans); font-weight:300; font-size:11px; letter-spacing:.04em; color:var(--white); opacity:.45; margin-left:8px; border:none; }
 .nav-links { display:flex; align-items:center; gap:24px; }
 .nav-link {
@@ -593,7 +599,7 @@ footer {
 
 <!-- NAV -->
 <nav>
-  <a href="index.html" class="nav-logo">NUMINOSITY.<span>stores</span></a>
+  <a href="index.html" class="nav-logo">NUMINOSITY.</a>
   <div class="nav-links">
     <a href="#" class="nav-link active">Discover</a>
     <a href="#" class="nav-link">Worlds</a>
